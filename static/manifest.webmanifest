@@ -1,0 +1,16 @@
+{
+	"name": "saltymiles6am",
+	"short_name": "saltymiles6am",
+	"description": "MAKE MILES SALTY AGAIN — amphibia on the move. chasing elevation with every jump.",
+	"start_url": "/",
+	"display": "standalone",
+	"background_color": "#0A0A0A",
+	"theme_color": "#0A0A0A",
+	"icons": [
+		{
+			"src": "/favicon.svg",
+			"sizes": "any",
+			"type": "image/svg+xml"
+		}
+	]
+}
